@@ -1,0 +1,164 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #1C1C1C;
+    font-family: 'Inter', sans-serif;
+    color:white;
+}
+
+header{
+    background-image: url("./images/header.png");
+    height:208px;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+.results{
+    background-color: #0E0E0E;
+    color:#2E2E2F;
+    font-size:18px;
+    min-height:571px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-top:60px;
+}
+
+.movies{
+
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+    padding-top:60px;
+}
+
+header, main{
+    width:550px;
+}
+main{
+    background-color: #0E0E0E;
+    color:#2E2E2F;
+    font-size:18px;
+    min-height:571px;
+}
+h1{
+    font-size: 42.79px;
+    color:white;
+}
+
+.watchlist-btn{
+    background: none;
+    color:white;
+    border:none;
+}
+.film-search{
+    position: absolute;
+    display: block;
+    top:195px;
+    width:550px;
+    margin-left:42px;
+    margin-right:auto;
+}
+
+.hidden{
+    display:none;
+}
+.search-text{
+    width: 342px;
+    background-color: #2E2E2F;
+    color:#A5A5A5;
+    border:none;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    padding-left:35px;
+}
+.search-btn{
+    width:120px;
+    background: #4B4B4B;
+    color:white;
+    border:none;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+  
+}
+
+.search-text, .search-btn{
+    height:36px
+}
+
+.input-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 100%; /* Adjust as needed */
+}
+
+.icon {
+  position: absolute;
+  left: 10px; /* Adjust spacing */
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px; /* Adjust icon size */
+  color: #9CA3AF; /* Grey-400 hex from your previous question */
+  pointer-events: none; /* Prevent icon from blocking input */
+}
+.movie{
+    display: flex;
+    justify-content: center;
+    border-bottom: 1px solid #2C2C2C;
+    margin-bottom: 10px;
+    padding-top: 5px;
+    padding-bottom: 15px;
+    gap:20px;
+}
+.movieDescription{
+    width:342px;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+}
+.title{
+    font-size: 18px;
+    color:white;
+}
+.details{
+    display: flex;
+    justify-content: space-between;
+    color:white;
+    font-size: 12px;
+    width: 304px;
+}
+.add-btn{
+    border-radius: 45px;
+}
+
+.plot{
+ font-size:14px;
+ height:60px;
+ color:#A5A5A5;
+}
+.poster{
+    width:99px;
+    height:147.41px;
+}
+h2 span{
+    font-size: 12px;
+}
+
+.watchlist-btn{
+    background-color: none;
+    border:none;
+}
+
+.errorText{
+    width:342px;
+    color:#787878;
+    font-size:18;
+    font-weight: 700;
+}
+
+
